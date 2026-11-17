@@ -1,3 +1,14 @@
+# GrabCue v0.0.10 2026-11-17
+
+This is the GrabCue v0.0.10 pre-release.
+This update reduces cases where the selection menu appears by mistake or a warning sound plays.
+
+## Main Changes
+
+- Dragging a window in menu-bar-only apps is less likely to trigger a warning sound or open the selection menu.
+- Clicking the Finder desktop or icons is less likely to open the selection menu by mistake.
+- When a shortcut cannot read the selected text, GrabCue now shows a short message instead of doing nothing.
+
 # GrabCue v0.0.9 2026-10-02
 
 This is the GrabCue v0.0.9 pre-release.
