@@ -1,3 +1,13 @@
+# GrabCue v0.0.11 2026-12-01
+
+This is the GrabCue v0.0.11 pre-release.
+This update lets you open links and files found in selected text together, and improves what gets saved to clipboard history.
+
+## Main Changes
+
+- From selected text or the command palette, you can open the links and files found there in one go.
+- Temporary or confidential copies from apps such as password managers are less likely to be saved in clipboard history.
+
 # GrabCue v0.0.10 2026-11-17
 
 This is the GrabCue v0.0.10 pre-release.
