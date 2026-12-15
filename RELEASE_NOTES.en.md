@@ -1,3 +1,14 @@
+# GrabCue v0.0.12 2026-12-15
+
+This is the GrabCue v0.0.12 pre-release.
+This update lets you find and open Vestibulet bookmarks from the command palette.
+
+## Main Changes
+
+- Type a short keyword in the command palette to search bookmarks you saved in Vestibulet and open them.
+- For files and folders, you can open them as usual, show them in Finder, open them in Vestibulet’s filer, or choose how to open them.
+- In Settings, you can turn this feature on or off, change the search keyword, and choose the default way to open folders.
+
 # GrabCue v0.0.11 2026-12-01
 
 This is the GrabCue v0.0.11 pre-release.
