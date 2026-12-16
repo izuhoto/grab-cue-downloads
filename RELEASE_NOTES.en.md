@@ -1,3 +1,12 @@
+# GrabCue v0.0.13 2026-12-16
+
+This is the GrabCue v0.0.13 pre-release.
+This update lets you list and open items related to a Vestibulet bookmark.
+
+## Main Changes
+
+- From a Vestibulet bookmark, you can list related items and open them.
+
 # GrabCue v0.0.12 2026-12-15
 
 This is the GrabCue v0.0.12 pre-release.
