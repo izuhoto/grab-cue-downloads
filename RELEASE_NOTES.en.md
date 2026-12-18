@@ -1,3 +1,13 @@
+# GrabCue v0.0.14 2026-12-18
+
+This is the GrabCue v0.0.14 pre-release.
+This update reads Vestibulet bookmarks more reliably and lets you follow related items from one list to the next.
+
+## Main Changes
+
+- GrabCue now reads Vestibulet bookmarks the way Vestibulet provides for other apps. Bookmarks and links you add or change in Vestibulet show up more reliably, and Vestibulet updates are less likely to affect them.
+- In a list of related items, select an item and press Tab or the Right Arrow key to open the list of items related to that item.
+
 # GrabCue v0.0.13 2026-12-16
 
 This is the GrabCue v0.0.13 pre-release.
