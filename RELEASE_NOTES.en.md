@@ -1,3 +1,13 @@
+# GrabCue v0.0.15 2026-12-21
+
+This is the GrabCue v0.0.15 pre-release.
+This update lets you look inside folders from Vestibulet bookmarks, and improves click detection in the selection menu.
+
+## Main Changes
+
+- When a Vestibulet bookmark or related item is a folder, press ⌘→ (or the button at the right end of the row) to open the list inside it and narrow it down by part of a name.
+- Improved the clickable area of the selection menu.
+
 # GrabCue v0.0.14 2026-12-18
 
 This is the GrabCue v0.0.14 pre-release.
